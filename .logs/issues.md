@@ -14,3 +14,15 @@
 - Summary: tariq-ai.com is a direct competitor, not adjacent: its Tariq Customs product does tariff classification, duty calculation and DUM preparation, priced 2400 DH/yr individual and 9600 DH/yr for 5 users, aimed at the same transitaires and importers. diwanassist.ma is a second paid incumbent doing HS browsing, duty rates and import VAT, and its name collides with ours. PRD rated competition Low.
 - Status: open
 - Impact: critical
+
+### [2026-09-17 10:40] [BLOCKER] — ADII PDFs rejected even from an interactive browser click
+- Specialist: Backend Dev
+- Summary: Update to the 10:05 WAF blocker. A real Chrome session clicking the Chapitre 85 link from the official index page is also rejected (F5 support ID 3980150205051388553). Pending the user's own manual click, the PDFs may be unavailable to the public entirely, not just to bots.
+- Status: open
+- Impact: critical
+
+### [2026-09-17 11:00] [BLOCKER] — ADII tariff documents rejected for a human user too
+- Specialist: Backend Dev
+- Summary: Confirms the 10:40 entry. The user's own manual attempt was rejected. The website is not a usable public source of chapter-level tariff data. The only remaining supply paths are a direct ADII data request, a licensed dataset, or manual curation from another source.
+- Status: open
+- Impact: critical

@@ -96,3 +96,12 @@ Do not proceed to Sprint 1. The decision belongs to the user, and there are thre
 1. **Pivot** to idea **A (Da3m.ma)** or **E (Fatoura.ma)** from `Desktop/idea-pool-sept-2026.md`. Diwana's foundation docs stay as a reusable template — none of the 10 documents were wasted effort.
 2. **Park Diwana pending the ADII data request.** Send the email, pursue idea A meanwhile, revisit if the data path opens.
 3. **Proceed anyway, repositioned** — shipment-ops-first, licensed or curated data, new name. Viable, but it is a different and harder product than the one approved this morning, and it should be re-entered at BRAINSTORM rather than continued from PLAN.
+
+---
+
+## Addendum (2026-09-17 10:40) — Story 0.2 retry through a real browser
+The index page `douane.gov.ma/adil/Tarif_pdf.asp` loaded normally in the user's own Chrome. Clicking the **Chapitre 85** link from that page, as a person would, returned the same F5 **"Request Rejected"** page (support ID `3980150205051388553`). We stopped after that one click.
+
+This strengthens Story 0.1: the chapter PDFs are refused even to an interactive browser, not just to scripts. They may be unavailable to the public entirely. Story 0.2 remains **BLOCKED**.
+
+**Update (11:00):** The user then tried by hand from their own browser, through both the old PDF index and the newer section browser at `/tarif/tarif/init.jsf`, and was also rejected. **The chapter documents are not publicly reachable through the ADII website at all, by script or by hand.** Story 0.2 is closed as blocked by the source. The only data paths left are the three listed under Story 0.1.

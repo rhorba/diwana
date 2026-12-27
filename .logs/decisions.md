@@ -14,3 +14,15 @@
 - Summary: SDR-1 batch tariff ingestion over live ADIL proxy; SDR-2 serverless-only, no worker; SDR-3 pgvector in primary DB; SDR-4 pure duty engine with zero I/O. ADR-1 modular monolith; ADR-2 multi-tenant from migration 001 (lesson from Moqawil); ADR-3 versioned immutable tariff data; ADR-4 store computed breakdown; ADR-5 AI classification advisory only.
 - Status: resolved
 - Impact: high
+
+### [2026-09-17 11:15] [DECISION] — Request tariff data directly from the ADII
+- Specialist: Project Manager
+- Summary: User chose to email the ADII for the tariff dataset and reuse terms. Recipient verified on the official contact page douane.gov.ma/web/guest/contacts: Direction Générale, dg_douane@douane.gov.ma. Draft in French prepared; awaiting user review, signature details and send confirmation.
+- Status: awaiting user approval
+- Impact: high
+
+### [2026-09-17 11:25] [DECISION] — ADII email parked
+- Specialist: Project Manager
+- Summary: User parked the ADII data-request email until further notice. Draft saved to docs/adii-data-request-draft.md. Not sent. Diwana stays at NO-GO; pivot/park/reposition decision still open.
+- Status: parked
+- Impact: high
